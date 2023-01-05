@@ -2,8 +2,8 @@ Welcome to the work from home logger wiki!
 
 ##### Table of Contents
 [Installation](#Installation)  
-[Usage](#Usage)
-[Log](#Log File)
+[Usage](#Usage)  
+[Log](#Log File)  
 [Feedback](#Feedback)  
 
 ## Installation
