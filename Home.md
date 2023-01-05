@@ -17,8 +17,11 @@ Follow these steps to run the app on startup:
 4. Place the wfh-log.exe here
 
 ## Usage
+1. Double-click the wfh-log.exe
 1. Enter a semi-colon (;) list of your home networks. For example `my house; mymobile;`
 2. Save
+
+The app will keep running in the tray if you close it.
 
 ## Logs
 The application logs once at startup and every hour.
