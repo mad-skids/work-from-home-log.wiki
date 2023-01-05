@@ -1,6 +1,8 @@
 Welcome to the work from home logger wiki!
 
-##### Table of Contents
+This is a Windows only app.
+
+## Table of Contents
 [Installation](#Installation)  
 [Usage](#Usage)  
 [Log](#Log)  
