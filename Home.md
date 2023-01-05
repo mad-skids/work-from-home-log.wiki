@@ -9,7 +9,7 @@ This is a Windows only app.
 [Feedback](#Feedback)  
 
 ## Installation
-1. Download the wfh-log.exe from releases
+1. Download the wfh-log.exe from [releases](https://github.com/dylan-george-field/work-from-home-logger/releases)
 2. Select Start Menu and type 'run'
 3. Open shell:startup
 4. Place the wfh-log.exe here
