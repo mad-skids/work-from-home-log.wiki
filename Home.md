@@ -2,12 +2,26 @@ Welcome to the work from home logger wiki!
 
 ##### Table of Contents
 [Installation](#Installation)  
-[Usage](#Usage)  
+[Usage](#Usage)
+[Log](#Log File)
 [Feedback](#Feedback)  
 
 ## Installation
+1. Download the wfh-log.exe from releases
+2. Select Start Menu and type 'run'
+3. Open shell:startup
+4. Place the wfh-log.exe here
 
 ## Usage
+1. Enter a semi-colon (;) list of your home networks. For example `my house; mymobile;`
+2. Save
+
+## Logs
+The application logs once at startup and every hour.
+
+The log will be in location: c:\users\{username}\appdata\local\wfh-log
+
+You only need a 4 week log to claim the fixed rate method for working from home expenses.
 
 ## Feedback
-Please send feedback and suggestions to [dylan.george.field@gmail.com](mailto:dylan.george.field@gmail.com)
+Please send feedback to [dylan.george.field@gmail.com](mailto:dylan.george.field@gmail.com)
