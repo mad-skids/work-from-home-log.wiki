@@ -1,5 +1,8 @@
 The application logs once at startup and every hour.
 
-The log will be in location: c:\users\{username}\appdata\local\wfh-log
+The log will be in location: `c:\users\{username}\appdata\local\wfh-log`
 
-You only need a 4 week log to claim the fixed rate method for working from home expenses.
+They are in CSV format and can be opened in a spreadsheet (such as microsoft excel or google sheets) if you change the filename to:
+`wfh.log.csv`.
+
+You only need a 4 week log to claim work from home expenses.
