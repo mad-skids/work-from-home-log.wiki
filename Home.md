@@ -1,8 +1,7 @@
-Welcome to the work from home logger wiki!
-
-A windows app to log work from home hours for the Australian Tax Office (ATO).
+Welcome to the work from home logbook wiki!
 
 ## Table of Contents
+[About]()
 [Installation](https://github.com/dylan-george-field/work-from-home-logger/wiki/Installation)  
 [Usage](https://github.com/dylan-george-field/work-from-home-logger/wiki/Usage)  
 [Log](https://github.com/dylan-george-field/work-from-home-logger/wiki/Logs)  
