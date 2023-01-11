@@ -1,1 +1,1 @@
-I acknowledge the traditional owners of the land I stand 🦘
+I acknowledge the traditional owners of the land 🦘
