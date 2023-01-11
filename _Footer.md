@@ -1,1 +1,1 @@
-www.georgefield.com.au
+I acknowledge the traditional owners of the land I stand 🦘
