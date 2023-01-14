@@ -7,5 +7,3 @@ I appreciate your feedback!
 Send it to:  
 
 [dylan.george.field@gmail.com](mailto:dylan.george.field@gmail.com)
-
-Donate some money!
